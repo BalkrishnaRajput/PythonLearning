@@ -1,5 +1,5 @@
-## 📁 Project Structure ```
-
+## 📁 Project Structure 
+```
 python-journey/
 │
 ├── README.md
