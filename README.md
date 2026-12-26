@@ -1,4 +1,4 @@
-# PythonLearning
+## 📁 Project Structure ```
 
 python-journey/
 │
@@ -196,4 +196,4 @@ python-journey/
 └── notes/
     ├── cheat-sheet.md
     ├── useful-resources.md
-    └── mistakes-and-lessons.md
+    └── mistakes-and-lessons.md ```
