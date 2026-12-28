@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # --------------------------------------------------
                 String (str)
 # --------------------------------------------------
@@ -72,3 +73,6 @@ print(type(empty_text))             # Output: <class 'str'>
 # "123" is text, not a number.
 # Quotes tell Python that the value is a string.
 # A string can contain one character or many characters.
+=======
+a = 'string'
+>>>>>>> 4f772ab (Strings Basics)
